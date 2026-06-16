@@ -4,8 +4,28 @@ import { motion } from 'framer-motion';
 const CursorEffect = () => {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [isHovering, setIsHovering] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
+    const mediaQuery = window.matchMedia('(max-width: 768px)');
+    const handleMediaChange = (e) => {
+      setIsMobile(e.matches);
+    };
+    
+    setIsMobile(mediaQuery.matches);
+    mediaQuery.addEventListener('change', handleMediaChange);
+    
+    return () => {
+      mediaQuery.removeEventListener('change', handleMediaChange);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (isMobile) {
+      document.body.style.cursor = 'auto';
+      return;
+    }
+
     // Hide default system cursor
     document.body.style.cursor = 'none';
 
@@ -34,7 +54,9 @@ const CursorEffect = () => {
       window.removeEventListener('mousemove', updateMousePosition);
       window.removeEventListener('mouseover', handleMouseOver);
     };
-  }, []);
+  }, [isMobile]);
+
+  if (isMobile) return null;
 
   const dotStyle = {
     position: 'fixed',

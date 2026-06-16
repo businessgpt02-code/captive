@@ -295,6 +295,17 @@
     padding: 100px 1.5rem 40px;
   }
   
+  .hero-editorial-title {
+    font-size: clamp(2.2rem, 8vw, 3.5rem);
+  }
+  
+  .hero-editorial-description {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  
   .luxury-countdown {
     padding: 1.8rem 1rem;
     gap: 0.5rem;
@@ -306,5 +317,40 @@
   
   .countdown-divider {
     height: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    padding: 90px 1rem 30px;
+  }
+  
+  .hero-editorial-title {
+    font-size: clamp(1.8rem, 9vw, 2.3rem);
+  }
+  
+  .hero-editorial-description {
+    margin-top: 1.5rem;
+    padding-top: 1.2rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  
+  .luxury-countdown {
+    padding: 1.2rem 0.5rem;
+    gap: 0.25rem;
+  }
+  
+  .count-num {
+    font-size: 1.5rem;
+  }
+  
+  .count-unit {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+  }
+  
+  .countdown-divider {
+    height: 25px;
   }
 }
