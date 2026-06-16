@@ -1,0 +1,122 @@
+.footer-section {
+  padding: 2rem 3rem 3rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.95) 0%, #000000 100%);
+  position: relative;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.footer-border-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.06) 30%, rgba(255, 255, 255, 0.06) 70%, transparent);
+}
+
+.footer-content {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+.footer-brand {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.footer-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.footer-logo-img {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 8px rgba(195, 155, 86, 0.35));
+}
+
+.footer-brand-name {
+  font-family: var(--font-secondary);
+  font-size: 1.1rem;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.footer-tagline {
+  color: var(--color-gold);
+  font-style: italic;
+  font-family: var(--font-secondary);
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+}
+
+.footer-location {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icon {
+  color: var(--color-text-muted);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  padding: 0.65rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.social-icon:hover {
+  background: rgba(195, 155, 86, 0.08);
+  border-color: rgba(195, 155, 86, 0.3);
+  box-shadow: 0 0 15px rgba(195, 155, 86, 0.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 2.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  font-weight: 300;
+}
+
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 1.5rem 1.5rem 2.5rem;
+  }
+  
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+  
+  .footer-brand {
+    text-align: center;
+    align-items: center;
+  }
+}

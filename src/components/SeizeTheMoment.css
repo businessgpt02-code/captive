@@ -1,0 +1,103 @@
+.seize-section {
+  position: relative;
+  min-height: 35vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #000000;
+  overflow: hidden;
+  padding: 10px 2rem 20px;
+  z-index: 10;
+}
+
+.seize-watermark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.watermark-svg {
+  width: min(80vw, 700px);
+  height: auto;
+  filter: blur(8px);
+}
+
+.seize-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.seize-text-container {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.seize-title {
+  font-family: var(--font-editorial);
+  font-size: clamp(2.8rem, 8.5vw, 8.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* Moving Liquid Gold-Fire Gradient Mask */
+.animated-gradient-text {
+  background: linear-gradient(
+    90deg, 
+    var(--color-gold) 0%, 
+    var(--color-gold-bright) 20%, 
+    var(--color-orange) 40%, 
+    var(--color-gold-bright) 60%, 
+    var(--color-amber) 80%,
+    var(--color-gold) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: liquid-gradient 6s linear infinite;
+  text-shadow: 0 0 40px rgba(195, 155, 86, 0.1);
+}
+
+@keyframes liquid-gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.seize-subtitle {
+  font-family: var(--font-secondary);
+  font-size: clamp(1.1rem, 2vw, 1.6rem);
+  font-style: italic;
+  font-weight: 300;
+  color: var(--color-text-muted);
+  margin-top: 3.5rem;
+  letter-spacing: 0.05em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 768px) {
+  .seize-section {
+    padding: 10px 1.5rem 10px;
+    min-height: 25vh;
+  }
+  .seize-subtitle {
+    margin-top: 2.5rem;
+  }
+}

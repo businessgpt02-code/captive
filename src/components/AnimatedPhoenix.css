@@ -1,0 +1,78 @@
+.phoenix-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Layered drifting nebula */
+.nebula-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  mix-blend-mode: screen;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.nebula-gold {
+  width: 55vw;
+  height: 55vw;
+  background: radial-gradient(circle, rgba(195, 155, 86, 0.08) 0%, rgba(0, 0, 0, 0) 70%);
+  top: 10%;
+  left: 15%;
+}
+
+.nebula-orange {
+  width: 48vw;
+  height: 48vw;
+  background: radial-gradient(circle, rgba(255, 78, 0, 0.06) 0%, rgba(0, 0, 0, 0) 70%);
+  bottom: 15%;
+  right: 15%;
+}
+
+.nebula-dark {
+  width: 65vw;
+  height: 65vw;
+  background: radial-gradient(circle, rgba(236, 159, 5, 0.05) 0%, rgba(0, 0, 0, 0) 75%);
+  top: 25%;
+  right: 25%;
+}
+
+.phoenix-silhouette {
+  width: min(45vw, 420px);
+  opacity: 0.12;
+  filter: drop-shadow(0 0 30px rgba(195, 155, 86, 0.25)) drop-shadow(0 0 60px rgba(255, 78, 0, 0.1));
+  z-index: 2;
+  transform-origin: center;
+}
+
+.phoenix-silhouette svg {
+  width: 100%;
+  height: 100%;
+}
+
+.embers-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+}
+
+.phoenix-ember {
+  position: absolute;
+  background: linear-gradient(135deg, var(--color-gold-bright), var(--color-orange));
+  border-radius: 50%;
+  filter: blur(0.5px) drop-shadow(0 0 3px rgba(255, 78, 0, 0.5));
+  opacity: 0;
+  mix-blend-mode: screen;
+}
